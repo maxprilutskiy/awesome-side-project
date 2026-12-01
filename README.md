@@ -209,6 +209,10 @@ If you have found some great tool or app (😍), please, contribute to **Side Pr
 
     [Pricing](https://plus.excalidraw.com/pricing): Free
 
+-   [Kite](https://kite.new/) - agent-first design canvas with Figma-class editing; Claude, ChatGPT, Cursor or Codex draw editable layers through a hosted MCP server, and frames export as HTML, React or Tailwind.
+
+    [Pricing](https://kite.new/pricing): free plan with unlimited editors and 3 files.
+
 #### Graphic assets
 
 -   [Iconfinder](https://www.iconfinder.com/) - a search engine for icons and illustrations.
