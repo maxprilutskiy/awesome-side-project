@@ -453,6 +453,10 @@ If you have found some great tool or app (😍), please, contribute to **Side Pr
 
     [Pricing](https://www.payoneer.com/about/fees/): 3% for credit card payments
 
+-   [IMBA Wallet](https://imbawallet.com/) - USDT/TON/BTC-funded virtual Visa/Mastercard cards (Apple Pay/Google Pay), travel eSIMs (150+ countries), 20,000+ gift cards, and MIT Ed25519 Agent API/MCP.
+
+    [Docs & Keyless MCP](https://api-docs.imbawallet.com/agent): Free docs MCP & OpenAPI 3.0.3 spec (`https://imbawallet.com/mcp/docs`).
+
 #### Banking
 
 -   [Wise](https://wise.com/gb/business/) - global business account.
