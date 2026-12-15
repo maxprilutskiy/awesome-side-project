@@ -440,6 +440,7 @@ If you have found some great tool or app (😍), please, contribute to **Side Pr
 ### Finance
 
 #### Payments
+-   [CinchDollars Free Payout & ROI Calculators](https://www.cinchdollars.com/tools) - free, zero-login calculators to compare PayPal/Payoneer/Stripe fees and measure real side-hustle hourly ROI.
 
 -   [Paddle](https://paddle.com/) - payment processor serving as a merchant of record.
 
