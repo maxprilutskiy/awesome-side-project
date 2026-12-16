@@ -192,6 +192,10 @@ If you have found some great tool or app (😍), please, contribute to **Side Pr
 
     [Pricing](https://github.com/daytonaio/daytona): Free.
 
+-   [Depyore](https://uniqueoss.com/docs/depyore) - Rebuild dependencies for an older Python or Node.js checkout without changing the original project. It writes a separate environment and a report.
+
+    [Pricing](https://github.com/uniqueopensource/depyore#readme): Free and open source (MIT).
+
 
 ### Design
 
