@@ -284,6 +284,10 @@ If you have found some great tool or app (😍), please, contribute to **Side Pr
 
     [Pricing](https://tally.so/pricing): 99% of Tally's features are available to all users for free and without limits.
 
+-   [Complaint Radar](https://mytab0r.github.io/complaint-radar/) - ranked pain themes from one- and two-star App Store reviews across 3 app niches (23 apps, 2,155 reviews, 28 themes).
+
+    [Pricing](https://mytab0r.github.io/complaint-radar/): free HTML/PDF samples; full ranked report $29 per niche ($99 for 3, $49/month).
+
 #### Virtual whiteboard
 
 -   [Miro](https://miro.com/) - Miro is the online collaborative whiteboarding platform to work together, from brainstorming with digital sticky notes to planning.
