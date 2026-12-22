@@ -198,6 +198,7 @@ If you have found some great tool or app (😍), please, contribute to **Side Pr
 #### Visual prototyping
 
 -   [Marvel](https://marvelapp.com/) - rapid prototyping tool.
+- [CompressPDF.dev](https://compresspdf.dev) - Free browser-based PDF compressor with no signup required.
 
     [Pricing](https://marvelapp.com/pricing): 1 user and 1 project come for free.
 
