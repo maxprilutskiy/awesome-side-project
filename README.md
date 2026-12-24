@@ -389,6 +389,10 @@ If you have found some great tool or app (😍), please, contribute to **Side Pr
 
     [Pricing](https://www.larksuite.com/en_us/pricing): Free plan includes Unlimited video call minutes (up to 350 participants), 200GB cloud storage, 500GB email storage, Customizable workflows etc.
 
+-   [Free Custom Domain Email](https://freecustomdomain.email/) - Hosted inboxes that let side-project teams send and receive mail on a domain they own, using webmail or an IMAP/SMTP client.
+
+    [Pricing](https://freecustomdomain.email/#plans): The limited public beta includes one domain, up to 10 separate mailboxes, and 500 MB of shared storage.
+
 #### Email
 
 -   [MailChimp](https://mailchimp.com/) - marketing automation platform and email marketing service.
