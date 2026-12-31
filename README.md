@@ -453,6 +453,10 @@ If you have found some great tool or app (😍), please, contribute to **Side Pr
 
     [Pricing](https://www.payoneer.com/about/fees/): 3% for credit card payments
 
+-   [Amazon VAT & E-Invoice Auditor](https://amazon-vat.metamirror.club/) - EU/UK Amazon VAT invoice auditor and zero-dependency Python CLI suite (117 release assets) for OSS thresholds, triangulation, EPR, and HMRC compliance.
+
+    [Pricing](https://amazon-vat.metamirror.club/#pricing): Free local browser audit scan and zero-dependency Python CLI tools; one-time Pro unlock available.
+
 #### Banking
 
 -   [Wise](https://wise.com/gb/business/) - global business account.
