@@ -453,6 +453,10 @@ If you have found some great tool or app (😍), please, contribute to **Side Pr
 
     [Pricing](https://www.payoneer.com/about/fees/): 3% for credit card payments
 
+-   [WareRushAI](https://warerushai.com/solutions/b2b-wholesale-marketplace) - unified AI inventory sync, order fulfillment, shipping labels, and automated invoicing hub for e-commerce and B2B side projects.
+
+    [Pricing](https://warerushai.com/solutions/b2b-wholesale-marketplace): Free starter tier available to launch and sync initial catalog.
+
 #### Banking
 
 -   [Wise](https://wise.com/gb/business/) - global business account.
