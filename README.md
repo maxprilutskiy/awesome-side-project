@@ -392,6 +392,7 @@ If you have found some great tool or app (😍), please, contribute to **Side Pr
 #### Email
 
 -   [MailChimp](https://mailchimp.com/) - marketing automation platform and email marketing service.
+-   [WhiteLabelSaaS](https://whitelabelsaas.io) - curated directory comparing 90+ white-label SaaS platforms for agencies with wholesale pricing and a free reseller margin calculator.
 
     [Pricing](https://mailchimp.com/pricing/marketing/): free plan includes up to 2,000 contacts, 10,000 sends per month, daily send limit of 2,000, 1 audience.
 
